@@ -8,3 +8,10 @@ Build and run tests:
 ```bash
 mvn test
 ```
+
+## Ride-hailing design
+
+The Uber ride-hailing implementation is in
+[`src/main/java/com/lld/ride/RideHailing.java`](src/main/java/com/lld/ride/RideHailing.java).
+The architecture, UML, lifecycle, and booking/matching/payment sequences are documented in
+[docs/uber-ride-hailing.md](docs/uber-ride-hailing.md).
